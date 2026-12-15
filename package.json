@@ -1,0 +1,24 @@
+{
+  "name": "dsh-channel-doctor",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness 账号渠道自检工具：遍历全部账号，每个账号发一次真实推理，汇总通过/失败并归类原因",
+  "type": "module",
+  "bin": {
+    "dsh-channel-doctor": "dsh-channel-doctor.mjs"
+  },
+  "scripts": {
+    "start": "node dsh-channel-doctor.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "channel-pack",
+    "account",
+    "healthcheck",
+    "self-check",
+    "our-free-model"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
